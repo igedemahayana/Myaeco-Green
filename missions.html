@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Green Mission Challenge</title>
+  <link rel="icon" href="assets/svg/Logo Green Mission Challenge.svg">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="src/css/output.css">
+  <link rel="stylesheet" href="src/css/style.css">
+
+</head>
+
+<body class="bg-[#F9FBF9]">
+  <!-- Hero Section -->
+  <section class="heroSection relative min-h-screen flex flex-col bg-cover bg-center">
+
+    <img src="assets/img/Gambar 6.jpg" alt="Background" class="absolute inset-0 w-full h-full object-cover z-0"
+      loading="lazy">
+
+    <div class="absolute inset-0 bg-black/40 z-0"></div>
+
+    <div class="relative z-10 mx-auto max-w-[1200px] w-full px-4 flex flex-col min-h-screen">
+
+      <!-- Navbar -->
+      <nav
+        class="mt-4 backdrop-blur-lg bg-white/10 border border-white/20 rounded-full flex justify-between items-center py-[16px] px-[32px]">
+        <!-- Nama Brand -->
+        <div>
+          <a href="" class="flex items-center gap-[8px] hover:scale-110 transition duration-300">
+            <span><img src="assets/svg/logo_myaeco_green.svg" alt=""></span>
+            <h1 class="text-white font-semibold text-xl">
+              Myaeco Green
+            </h1>
+          </a>
+        </div>
+
+        <!-- Menu Navbar -->
+        <ul class="gap-8 hidden lg:flex">
+          <li
+            class="text-[16px] text-white font-semibold hover:underline hover:scale-110 transition duration-300 cursor-pointer"">
+            <a href=" index.html">
+            Beranda
+            </a>
+          </li>
+          <li
+            class="text-[16px]  text-white font-semibold hover:underline hover:scale-110 transition duration-300 cursor-pointer">
+            <a href="index.html#about-section">
+              Tentang Kami
+            </a>
+          </li>
+          <li
+            class="text-[16px] text-white font-semibold hover:underline hover:scale-110 transition duration-300 cursor-pointer">
+            <a href="tracker.html">
+              Tracker Misi
+            </a>
+          </li>
+          <li
+            class="text-[16px] text-white font-semibold underline hover:scale-110 transition duration-300 cursor-pointer">
+            <a href="missions.html">
+              Quest EXP
+            </a>
+          </li>
+          <li
+            class="text-[16px]  text-white font-semibold hover:underline hover:scale-110 transition duration-300 cursor-pointer">
+            <a href="market.html">
+              Eco Market
+            </a>
+          </li>
+        </ul>
+
+        <!-- Responsive Mobile Hamburger -->
+        <div class="lg:hidden block buttonToogle">
+          <button>
+            <img src="assets/svg/hamburger.svg" alt=""
+              class="hover:scale-110 hover:cursor-pointer transition duration-300">
+          </button>
+        </div>
+      </nav>
+
+      <!-- Mobile Menu -->
+      <div class="mobileMenu hidden">
+        <ul class="my-4 gap-8">
+          <li
+            class="py-4 px-3 hover:bg-white/10 transition duration-300 text-[16px] text-white font-semibold cursor-pointer">
+            <a href="index.html">
+              Beranda
+            </a>
+          </li>
+          <li
+            class="py-4 px-3 hover:bg-white/10 transition duration-300 text-[16px] text-white font-semibold cursor-pointer">
+            <a href="index.html#about-section">
+              Tentang Kami
+            </a>
+          </li>
+          <li
+            class="py-4 px-3 hover:bg-white/10 transition duration-300 text-[16px] text-white font-semibold cursor-pointer">
+            <a href="tracker.html">
+              Tracker Misi
+            </a>
+          </li>
+          <li
+            class="py-4 px-3 hover:bg-white/10 transition duration-300 text-[16px] text-white font-semibold cursor-pointer">
+            <a href="#">
+              Quest EXP
+            </a>
+          </li>
+          <li
+            class="py-4 px-3 hover:bg-white/10 transition duration-300 text-[16px] text-white font-semibold cursor-pointer">
+            <a href="market.html">
+              Eco Market
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="flex-grow flex items-center">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-end w-full py-12">
+
+          <div class="text-white space-y-6">
+            <div
+              class="inline-block backdrop-blur-md bg-white/10 border border-white/20 px-4 py-1.5 rounded-full text-sm">
+              Mulai Tantangan Hijau
+            </div>
+            <h1 class="text-5xl md:text-[52px] font-bold leading-[1.1]">
+              Selesaikan Misi Hijau dan Kumpulkan EXP.
+            </h1>
+            <p class="text-lg text-white/80 max-w-lg leading-relaxed text-justify md:text-start">
+              Bangun kebiasaan ramah lingkungan melalui berbagai tantangan mingguan yang interaktif, mulai dari
+              mengurangi plastik, menghemat energi, hingga aksi nyata menjaga lingkungan bersama komunitas Myaeco Green.
+            </p>
+            <button
+              class="bg-[#76C200] hover:bg-lime-500 text-black font-medium py-[16px] px-[32px] rounded-full flex items-center gap-[8px] hover:-translate-y-2 hover:cursor-pointer transition duration-300">
+              <a href="#missions-section">
+                Mulai Misi Sekarang
+              </a>
+              <img src="assets/svg/arrow-right.svg" alt="" loading="lazy">
+            </button>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Missions Section -->
+  <section id="missions-section" class="py-24 px-4 relative overflow-hidden">
+    <!-- Dekorasi Background -->
+    <div class="absolute top-0 right-0 w-96 h-96 bg-[#76C200]/5 blur-[120px] -z-10"></div>
+    <div class="absolute bottom-0 left-0 w-96 h-96 bg-emerald-500/5 blur-[120px] -z-10"></div>
+
+    <div class="max-w-3xl mx-auto">
+      <div class="text-center mb-16">
+        <h2 class="text-xs font-black text-[#008B3C] uppercase tracking-[0.3em] mb-3">Weekly Challenge</h2>
+        <h1 class="text-4xl md:text-5xl font-black text-slate-900 leading-none">Misi <span
+            class="text-[#008B3C]">Mingguan</span>
+        </h1>
+        <p class="text-slate-500 mt-4 font-medium">Setiap misi yang selesai membawamu lebih dekat ke reward eksklusif.
+        </p>
+      </div>
+
+      <!-- Container Misi -->
+      <div id="mission-list" class="space-y-4">
+        <!-- JS akan merender kartu dengan class "glass-card p-6 rounded-[24px] shadow-sm border border-slate-100 flex justify-between items-center group hover:border-[#008B3C] transition-all" -->
+      </div>
+
+      <!-- Sticky Wallet Bar -->
+      <div class="mt-12 sticky bottom-8 z-50">
+        <div
+          class="bg-slate-900/95 backdrop-blur-xl p-5 md:p-6 rounded-[32px] shadow-2xl shadow-slate-900/20 border border-white/10 flex justify-between items-center">
+          <div class="flex items-center gap-4">
+            <div class="w-12 h-12 bg-[#76C200]/20 rounded-2xl flex items-center justify-center">
+              <span>
+                <img src="assets/svg/Green Mission Challenge.svg" alt="">
+              </span>
+            </div>
+            <div>
+              <p class="text-[10px] font-black text-slate-400 uppercase tracking-widest">Total Progress</p>
+              <h2 class="text-2xl font-black text-white leading-none">
+                <span id="exp-display">0</span> <span class="text-[#76C200] text-sm italic">EXP</span>
+              </h2>
+            </div>
+          </div>
+          <a href="market.html"
+            class="bg-[#007A3B] hover:bg-[#006E35] text-white px-8 py-3.5 rounded-2xl font-black text-sm transition-all duration-300 flex items-center gap-2 group">
+            Buka Market
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer w-full mt-[120px] border-t border-slate-200">
+    <div class="mx-auto max-w-[1200px] px-6 py-[60px]">
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-y-10 lg:gap-x-8">
+
+        <!-- Col 1 -->
+        <div class="flex flex-col gap-y-6 lg:col-span-2">
+          <!-- Logo Website -->
+          <div class="flex items-center gap-3">
+            <img src="assets/svg/Logo Myaeco.svg" alt="Myastudy Logo" class="h-10 lg:h-12 w-auto">
+            <h1 class="text-black text-2xl font-semibold">Myaeco Green</h1>
+            </a>
+          </div>
+          <!-- Deskripsi Singkat Tujuan Website -->
+          <p class="text-slate-600 max-w-[280px] leading-relaxed">
+            Membangun Kebiasaan Hijau melalui Teknologi untuk Masa Depan Bumi yang Lebih Berkelanjutan.
+          </p>
+        </div>
+
+        <!-- Col 2 Perusahaan -->
+        <div class="flex flex-col gap-4">
+          <h3 class="text-black font-semibold text-lg tracking-wider">
+            Perusahaan
+          </h3>
+          <ul class="flex flex-col gap-3">
+            <li>
+              <a href="index.html" class="text-slate-600 hover:text-[#008B3C] transition">
+                Beranda
+              </a>
+            </li>
+            <li>
+              <a href="index.html#about-section" class="text-slate-600 hover:text-[#008B3C] transition">
+                Tentang Kami
+              </a>
+            </li>
+            <li>
+              <a href="index.html#features-section" class="text-slate-600 hover:text-[#008B3C] transition">
+                Fitur
+              </a>
+            </li>
+            <li>
+              <a href="index.html#cta-section" class="text-slate-600 hover:text-[#008B3C] transition">
+                Mulai Berdampak
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Col 3 Fitur -->
+        <div class="flex flex-col gap-4">
+          <h3 class="text-black font-semibold text-lg tracking-wider">Fitur</h3>
+          <ul class="flex flex-col gap-3">
+            <li>
+              <a href="tracker.html" class="text-slate-600 hover:text-[#008B3C] transition">
+                Tracker Emisi
+              </a>
+            </li>
+            <li>
+              <a href="missions.html" class="text-slate-600 hover:text-[#008B3C] transition">
+                Quest EXP
+              </a>
+            </li>
+            <li>
+              <a href="market.html" class="text-slate-600 hover:text-[#008B3C] transition">
+                Eco Marketplace
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Col 4 -->
+        <div class="flex flex-col gap-4">
+          <h3 class="text-black font-semibold text-lg tracking-wider">Kontak</h3>
+          <ul class="flex flex-col gap-3">
+            <li class="flex items-center gap-2 text-slate-600">
+              <span>+62-887-362-6624</span>
+            </li>
+            <li class="flex items-center gap-2 text-slate-600 break-all">
+              <span>mahayanaaa3@gmail.com</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div class="mt-16 pt-8 border-t border-slate-200 text-center lg:text-left">
+        <p class="text-slate-500 text-sm">
+          Copyright ©2026 <span class="font-semibold text-[#008B3C]">Myaeco Green</span>. All rights reserved.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="src/js/main.js"></script>
+  <script src="src/js/missions.js"></script>
+</body>
+
+</html>
