@@ -2,9 +2,10 @@
 
 ## Teknologi yang digunakan
 
-1. HTML
-2. Tailwind
-3. JavaScript
+1. Figma
+2. HTML
+3. Tailwind
+4. JavaScript
 
 ## Cara Menjalankan Project Myaeco Green
 
