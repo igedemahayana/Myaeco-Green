@@ -9,8 +9,6 @@
   Klik Link Website</a> 
 </p>
 
-## Teknologi yang digunakan
-
 ## Teknologi & Library yang saya gunakan
 
 | Technology   | Description                               |
@@ -42,7 +40,7 @@ Jika menggunakan Visual Studio Code:
 2. Cari Live Server
 3. Install extension tersebut
 
-<p align="center">
+<p>
   <img src="Images/Extension_Live_Server.png" alt="Hero Section" width="900">
 </p>
 
@@ -52,7 +50,7 @@ Setelah extension terinstall:
 
 Klik tombol “Go Live” di pojok kanan bawah Visual Studio Code
 
-<p align="center">
+<p>
   <img src="Images/Go_Live_Start.png" alt="Hero Section" width="900">
 </p>
 
@@ -62,24 +60,24 @@ Setelah berhasil, website Myaeco Green akan otomatis terbuka di browser.
 
 ### Hero Section
 
-<p align="center">
+<p>
   <img src="Images/Hero_Section.png" alt="Hero Section" width="900">
 </p>
 
 ### Tracker Misi
 
-<p align="center">
+<p>
   <img src="Images/Tracker_Misi.png" alt="Tracker Misi" width="900">
 </p>
 
 ### Quest EXP
 
-<p align="center">
+<p>
   <img src="Images/Quest_EXP.png" alt="Quest EXP" width="900">
 </p>
 
 ### Eco Market
 
-<p align="center">
+<p>
   <img src="Images/Eco_Market.png" alt="Eco Market" width="900">
 </p>
