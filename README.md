@@ -1,11 +1,24 @@
 # Judul Website: Myaeco Green
 
+<p >
+  <img src="Images\Website-Myaeco-Green.webp" alt="Portofolio Mahayana" width="100%">
+</p>
+
+<p>
+  <a href="https://myaeco.vercel.app/">
+  Klik Link Website</a> 
+</p>
+
 ## Teknologi yang digunakan
 
-1. Figma
-2. HTML
-3. Tailwind
-4. JavaScript
+## Teknologi & Library yang saya gunakan
+
+| Technology   | Description                               |
+| ------------ | ----------------------------------------- |
+| Figma        | Tools untuk Design Website                |
+| HTML5        | Struktur dan semantic markup website      |
+| Tailwind CSS | Utility-first CSS framework untuk styling |
+| JavaScript   | Bahasa pemrograman untuk interaktivitas   |
 
 ## Cara Menjalankan Project Myaeco Green
 
